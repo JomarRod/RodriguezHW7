@@ -1,0 +1,5 @@
+#!/bin/bash
+echo "Building the GPIO60 Apps"
+g++ -Wall GPIO60_HIGH.cpp -o GPIO60_HIGH
+g++ -Wall GPIO60_LOW.cpp -o GPIO60_LOW
+echo "done"

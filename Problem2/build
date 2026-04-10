@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "Building the GPIO60 Apps"
+g++ -Wall GPIO60_BUTTON.cpp -o GPIO60_BUTTON
+echo "done"

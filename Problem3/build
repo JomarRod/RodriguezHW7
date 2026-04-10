@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "Building my Gpio App"
+g++ -Wall myGpio.cpp myGpioApp.cpp -o myGpioApp
+echo "done"
